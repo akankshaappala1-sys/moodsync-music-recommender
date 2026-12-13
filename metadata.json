@@ -1,0 +1,6 @@
+{
+  "name": "MoodSync – Emotion-based Music Recommender",
+  "description": "Discover music tailored to your current emotion using text, quick mood chips, or optional in-browser webcam expression analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
